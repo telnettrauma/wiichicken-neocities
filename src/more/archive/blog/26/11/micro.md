@@ -3,6 +3,23 @@ layout: blog/26/micro/micro.njk
 title: "november 2026 microblog"
 permalink: "/more/archive/blog/26/11/micro.html"
 ---
+## november 30, 2026
+
+### maybe i kinda like logseq (18:10)
+
+i played around with [Logseq](https://logseq.com/){target=_blank} a little bit, and i found there are a lot of things about it that i actually really like:
+
+- it being an outliner
+- the way blocks can be tagged; so quotes, tasks, etc. can be collected and stuff
+- how the whole journal system works
+
+however, when looking on Reddit i found out there are still a lot of things that maybe aren't so great about it:
+
+- chances of corruption
+- lack of updates and stuff
+
+not to mention how the whole homepage is very obviously vibe coded
+
 ## november 16, 2026
 
 ### small thing about myself ive noticed (21:15)
