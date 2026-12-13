@@ -15,7 +15,7 @@ nav {
 	position: fixed;
 	bottom: 0;
 	background-color: black;
-	border-top: 1px solid #ff7b00;
+	border-top: 1px solid #F700AF;
 	width: 100%;
 }
 .topLinks {
@@ -42,32 +42,27 @@ nav {
 	background-size: cover !important;
 }
 .topLinks a:nth-child(2) {
-	/* color: #c5e7ff; */
-	color: #ffdcbd;
+	color: #c5e7ff;
 	--background: blue;
 }
 .topLinks a:nth-child(2) .nav-icon {background: url(/resources/nav/navicons.png) 0 0;}
 .topLinks a:nth-child(3) {
-	/* color: #dce1ff; */
-	color: #ffdbc9;
+	color: #dce1ff;
 	--background: #0059ff;
 }
 .topLinks a:nth-child(3) .nav-icon {background: url(/resources/nav/navicons.png) -24px 0;}
 .topLinks a:nth-child(4) {
-	/* color: #ffd6fe; */
-	color: #ffd9dd;
+	color: #ffd6fe;
 	--background: #dd00ff;
 }
 .topLinks a:nth-child(4) .nav-icon {background: url(/resources/nav/navicons.png) -48px 0;}
 .topLinks a:nth-child(5) {
-	/* color: #ffdadb; */
-	color: #ffd7f6;
+	color: #ffdadb;
 	--background: #ff0055;
 }
 .topLinks a:nth-child(5) .nav-icon {background: url(/resources/nav/navicons.png) -72px 0;}
 .topLinks a:nth-child(6) {
-	/* color: #ffdad6; */
-	color: #f2daff;
+	color: #ffdad6;
 	--background: red;
 }
 .topLinks a:nth-child(6) .nav-icon {background: url(/resources/nav/navicons.png) -96px 0;}
