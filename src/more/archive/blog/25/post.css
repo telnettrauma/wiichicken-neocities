@@ -131,7 +131,7 @@ nav {
 	margin: 0 auto 0 auto;
 	--text-color: #201b13;
 	color: var(--text-color);
-	background-color: #fffcfa;
+	background-color: #fff8f8;
 	max-width: 700px;
 	font-size: 16px;
 	padding: 20px;
@@ -156,7 +156,7 @@ img {max-width: 100%;}
 .content-area.default #table-of-contents {
 	width: 100%;
 	padding: 10px;
-	background-color: #ffdcc0;
+	background-color: #ffd8e8;
 }
 .content-area.default #table-of-contents summary {
 	font-family: 'Kode Mono', monospace;
