@@ -118,7 +118,7 @@ nav {
 	--blend: #ffd8e8;
 	--border: #d4c2c8;
 	background: var(--blend);
-	background-image: url('/more/archive/blog/25/res/bg/light.png');
+	background-image: url('/more/archive/blog/26/res/micro/bg/light.png');
 	scrollbar-width: 8px;
 	scrollbar-color: var(--accent) var(--blend);
 }
@@ -227,19 +227,19 @@ img {max-width: 100%;}
 
 @media (prefers-color-scheme: dark) {
 	.content-area.default {
-		background-image: url('/more/archive/blog/25/res/bg/dark.png');
-		--border: #50453a;
-		--blend: #211a14;
+		background-image: url('/more/archive/blog/26/res/micro/bg/dark.png');
+		--border: #21191d;
+		--blend: #20181c;
 		--body-accent: var(--accent);
 		scrollbar-color: var(--accent) var(--blend);
 	}
-	.content-area.default #article-date {color: #e0c1a3;}
+	.content-area.default #article-date {color: #d4c2c8;}
 	.content-area.default main {
-		--text-color: #eee0d5;
-		background-color: #19120c;
+		--text-color: #eedfe3;
+		background-color: #181114;
 	}
-	.content-area.default .footnotes-sep:before {background-color: #19120c;}
-	.content-area.default #table-of-contents {background-color: #59422d;}
+	.content-area.default .footnotes-sep:before {background-color: #181114;}
+	.content-area.default #table-of-contents {background-color: #521d3b;}
 }
 
 @media only screen and (min-width: 700px) {
