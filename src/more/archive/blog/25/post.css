@@ -115,7 +115,7 @@ nav {
 .content-area.default {
 	--accent: #f700af;
 	--body-accent: #eb00a8;
-	--blend: #ffd8e8;
+	--blend: #ffecf2;
 	--border: #d4c2c8;
 	background: var(--blend);
 	background-image: url('/more/archive/blog/26/res/micro/bg/light.png');
@@ -146,7 +146,7 @@ img {max-width: 100%;}
 	font-family: 'Kode Mono', monospace;
 	font-weight: bold;
 	font-size: 6vw;
-	color: #58432c;
+	color: #521d3b;
 }
 .content-area.default #table-of-contents {
 	width: 100%;
@@ -252,7 +252,7 @@ img {max-width: 100%;}
 		overflow-y: scroll;
 		width: calc(100vw - 10px);
 		height: calc(100vh - 55px);
-		border: 1px solid #ff9c01;
+		border: 1px solid #f700af;
 	}
 	nav {
 		position: unset;
